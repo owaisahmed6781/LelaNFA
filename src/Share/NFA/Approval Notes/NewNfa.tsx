@@ -455,7 +455,7 @@ const NewNfa: React.FC<INfaProps> = ({ context, sp }) => {
         if (currentLevel === 0 && id !== null) {
           currentLevel = level;
           currentApproverId = id;
-
+  console.log("PERSON →", currentApproverId);
         }
 
       });
@@ -647,11 +647,6 @@ const NewNfa: React.FC<INfaProps> = ({ context, sp }) => {
 
 
 
-
-
-
-
-
         setNfaDocItemId(itemId)
         await handleUploadAttachments(itemId);
         await loadAttachments(itemId);
@@ -663,6 +658,7 @@ const NewNfa: React.FC<INfaProps> = ({ context, sp }) => {
     }
     catch (error) {
       console.error("not save in list ", error)
+      
     }
   }
 
