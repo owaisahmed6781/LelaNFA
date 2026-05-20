@@ -1,0 +1,8 @@
+{
+  "extends": "./node_modules/@microsoft/spfx-web-build-rig/profiles/default/tsconfig-base.json",
+    "compilerOptions": {
+    "lib": ["ES2017", "DOM"],
+    "target": "ES2017",
+     "ignoreDeprecations": "5.0"
+  },
+}

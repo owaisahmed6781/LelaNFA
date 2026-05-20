@@ -1,0 +1,254 @@
+/* =========================
+   FONT FAMILY
+========================= */
+
+$font-family-primary: 'Segoe UI', sans-serif;
+$font-family-secondary: 'Arial', sans-serif;
+
+
+/* =========================
+   FONT SIZES
+========================= */
+
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-md: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+$font-size-2xl: 24px;
+$font-size-3xl: 28px;
+$font-size-4xl: 32px;
+$font-size-5xl: 40px;
+
+
+/* =========================
+   FONT WEIGHTS
+========================= */
+
+$font-weight-thin: 100;
+$font-weight-extra-light: 200;
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semi-bold: 600;
+$font-weight-bold: 700;
+$font-weight-extra-bold: 800;
+$font-weight-black: 900;
+
+
+/* =========================
+   LINE HEIGHTS
+========================= */
+
+$line-height-xs: 16px;
+$line-height-sm: 20px;
+$line-height-md: 24px;
+$line-height-lg: 28px;
+$line-height-xl: 32px;
+$line-height-2xl: 40px;
+
+
+/* =========================
+   TEXT COLORS
+========================= */
+
+$color-text-primary: #111827;
+$color-text-secondary: #374151;
+$color-text-muted: #6B7280;
+$color-text-light: #9CA3AF;
+$color-text-white: #FFFFFF;
+$color-text-success: #16A34A;
+$color-text-warning: #F59E0B;
+$color-text-danger: #DC2626;
+$color-text-info: #0EA5E9;
+
+
+/* =========================
+   BRAND / PRIMARY COLORS
+========================= */
+
+$color-primary: #2563EB;
+$color-primary-hover: #1D4ED8;
+$color-primary-light: #DBEAFE;
+
+$color-secondary: #6B7280;
+$color-secondary-hover: #4B5563;
+
+
+/* =========================
+   BACKGROUND COLORS
+========================= */
+
+$bg-body: #F3F4F6;
+$bg-page: #F9FAFB;
+$bg-card: #FFFFFF;
+$bg-hover: #EFF6FF;
+$bg-selected: #DBEAFE;
+$bg-disabled: #E5E7EB;
+
+$bg-success: #ECFDF5;
+$bg-warning: #FFFBEB;
+$bg-danger: #FEF2F2;
+$bg-info: #F0F9FF;
+
+
+/* =========================
+   BORDER COLORS
+========================= */
+
+$border-light: #E5E7EB;
+$border-medium: #D1D5DB;
+$border-dark: #9CA3AF;
+
+$border-primary: #2563EB;
+$border-success: #16A34A;
+$border-danger: #DC2626;
+
+
+/* =========================
+   SHADOWS
+========================= */
+
+$shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+$shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+$shadow-xl: 0 8px 24px rgba(0, 0, 0, 0.16);
+
+
+/* =========================
+   BORDER RADIUS
+========================= */
+
+$radius-xs: 4px;
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 14px;
+$radius-xl: 18px;
+$radius-2xl: 24px;
+$radius-round: 9999px;
+
+
+/* =========================
+   SPACING / PADDING / MARGIN
+========================= */
+
+$space-0: 0;
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$space-7: 28px;
+$space-8: 32px;
+$space-9: 36px;
+$space-10: 40px;
+
+
+/* =========================
+   COMMON COMPONENT SIZES
+========================= */
+
+$input-height: 42px;
+$button-height: 40px;
+$button-height-lg: 48px;
+$modal-width: 600px;
+$sidebar-width: 260px;
+$header-height: 64px;
+
+
+/* =========================
+   TYPOGRAPHY STYLES
+========================= */
+
+$page-title-size: $font-size-4xl;
+$page-title-weight: $font-weight-bold;
+$page-title-color: $color-text-primary;
+
+$section-title-size: $font-size-2xl;
+$section-title-weight: $font-weight-semi-bold;
+$section-title-color: $color-text-secondary;
+
+$card-title-size: $font-size-xl;
+$card-title-weight: $font-weight-semi-bold;
+$card-title-color: $color-text-secondary;
+
+$body-text-size: $font-size-md;
+$body-text-weight: $font-weight-regular;
+$body-text-color: $color-text-secondary;
+
+$small-text-size: $font-size-sm;
+$small-text-weight: $font-weight-regular;
+$small-text-color: $color-text-muted;
+
+
+/* =========================
+   BUTTON COLORS
+========================= */
+
+$button-primary-bg: $color-primary;
+$button-primary-text: #FFFFFF;
+$button-primary-hover: $color-primary-hover;
+
+$button-secondary-bg: #FFFFFF;
+$button-secondary-text: $color-text-secondary;
+$button-secondary-border: $border-medium;
+
+$button-danger-bg: #DC2626;
+$button-danger-hover: #B91C1C;
+
+
+/* =========================
+   TABLE COLORS
+========================= */
+
+$table-header-bg: #F9FAFB;
+$table-header-text: #374151;
+$table-row-bg: #FFFFFF;
+$table-row-hover: #F3F4F6;
+$table-border: #E5E7EB;
+
+
+/* Font */
+$font-family-primary: 'Segoe UI', sans-serif;
+
+/* Font Sizes */
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-md: 16px;
+$font-size-lg: 18px;
+
+/* Font Weights */
+$font-weight-medium: 500;
+$font-weight-semi-bold: 600;
+$font-weight-bold: 700;
+
+/* Colors */
+$color-primary: #2563eb;
+$color-primary-hover: #1d4ed8;
+
+$color-success: #16a34a;
+$color-success-hover: #15803d;
+
+$color-danger: #dc2626;
+$color-danger-hover: #b91c1c;
+
+$color-text-primary: #111827;
+$color-text-secondary: #374151;
+$color-text-white: #ffffff;
+
+$bg-card: #ffffff;
+$bg-body: #f3f4f6;
+
+$border-medium: #d1d5db;
+
+/* Radius */
+$radius-md: 10px;
+
+/* Spacing */
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+
+/* Sizes */
+$button-height: 40px;

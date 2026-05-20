@@ -1,0 +1,263 @@
+@import './variables.scss';
+
+/* Layout */
+.pageContainer {
+  padding: $space-6;
+  background: $bg-body;
+  min-height: 100vh;
+}
+
+.section {
+  margin-bottom: $space-6;
+}
+
+.row {
+  display: flex;
+  gap: $space-4;
+  flex-wrap: wrap;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Heading */
+.pageTitle {
+  font-size: $font-size-4xl;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  margin-bottom: $space-5;
+}
+
+.sectionTitle {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-semi-bold;
+  color: $color-text-secondary;
+  margin-bottom: $space-4;
+}
+
+/* Card */
+.card {
+  background: $bg-card;
+  border: 1px solid $border-light;
+  border-radius: $radius-lg;
+  padding: $space-5;
+  box-shadow: $shadow-md;
+}
+
+/* Input */
+.inputWrapper {
+  width: 100%;
+  margin-bottom: $space-4;
+}
+
+.inputLabel {
+  display: block;
+  margin-bottom: $space-2;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-secondary;
+}
+
+.inputField {
+  width: 100%;
+  height: $input-height;
+  padding: 0 $space-3;
+  border: 1px solid $border-medium;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  background: $bg-card;
+}
+
+.inputField:focus {
+  outline: none;
+  border-color: $color-primary;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Dropdown */
+.selectField {
+  width: 100%;
+  height: $input-height;
+  padding: 0 $space-3;
+  border: 1px solid $border-medium;
+  border-radius: $radius-md;
+  background: $bg-card;
+  font-size: $font-size-sm;
+}
+
+/* Textarea */
+.textAreaField {
+  width: 100%;
+  min-height: 120px;
+  padding: $space-3;
+  border: 1px solid $border-medium;
+  border-radius: $radius-md;
+  resize: vertical;
+}
+
+/* Button */
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 $space-5;
+  height: $button-height;
+  border: none;
+  border-radius: $radius-md;
+  background: $color-primary;
+  color: $color-text-white;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semi-bold;
+  cursor: pointer;
+}
+
+.primaryButton:hover {
+  background: $color-primary-hover;
+}
+
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 $space-5;
+  height: $button-height;
+  border: 1px solid $border-medium;
+  border-radius: $radius-md;
+  background: $bg-card;
+  color: $color-text-secondary;
+  cursor: pointer;
+}
+
+/* Table */
+.commonTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: $bg-card;
+}
+
+.commonTable th {
+  background: $table-header-bg;
+  color: $table-header-text;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semi-bold;
+  padding: $space-4;
+}
+
+.commonTable td {
+  padding: $space-4;
+  border-bottom: 1px solid $table-border;
+  color: $color-text-secondary;
+}
+
+/* Modal */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalContent {
+  width: 100%;
+  max-width: 600px;
+  background: $bg-card;
+  border-radius: $radius-xl;
+  padding: $space-6;
+  box-shadow: $shadow-xl;
+}
+
+/* Validation */
+.errorText {
+  margin-top: $space-1;
+  font-size: $font-size-xs;
+  color: $color-text-danger;
+}
+
+.successText {
+  margin-top: $space-1;
+  font-size: $font-size-xs;
+  color: $color-text-success;
+}
+
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: $radius-round;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+}
+
+.badgeSuccess {
+  background: $bg-success;
+  color: $color-text-success;
+}
+
+.badgeWarning {
+  background: $bg-warning;
+  color: $color-text-warning;
+}
+
+.badgeDanger {
+  background: $bg-danger;
+  color: $color-text-danger;
+}
+
+
+
+.commonButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.commonButton.back {
+  background: $bg-card;
+  color: $color-text-secondary;
+  border-color: $border-medium;
+}
+
+.commonButton.back:hover {
+  background: $bg-body;
+}
+
+.commonButton.submit {
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.commonButton.submit:hover {
+  background: $color-primary-hover;
+}
+
+.commonButton.approve {
+  background: $color-success;
+  color: $color-text-white;
+}
+
+.commonButton.approve:hover {
+  background: $color-success-hover;
+}
+
+.commonButton.reject {
+  background: $color-danger;
+  color: $color-text-white;
+}
+
+.commonButton.reject:hover {
+  background: $color-danger-hover;
+}
+
+.commonButton.secondary {
+  background: $bg-card;
+  color: $color-text-primary;
+  border: 1px solid $border-medium;
+}
+
+.commonButton.secondary:hover {
+  background: $bg-body;
+}
