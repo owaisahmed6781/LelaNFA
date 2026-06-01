@@ -455,7 +455,7 @@ const NewNfa: React.FC<INfaProps> = ({ context, sp }) => {
         if (currentLevel === 0 && id !== null) {
           currentLevel = level;
           currentApproverId = id;
-  console.log("PERSON →", currentApproverId);
+  console.log("PERSON →", person);
         }
 
       });
