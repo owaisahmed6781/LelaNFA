@@ -311,26 +311,7 @@ const HomeView: React.FC<INfaProps> = ({ context, sp }) => {
 
     return (
         <>
-            {/* <style>
-            {`
-            @media print {
-
-                button,
-                textarea {
-                    display: none !important;
-                }
-
-                body {
-                    background: white !important;
-                }
-
-                @page {
-                    size: A4;
-                    margin: 10mm;
-                }
-            }
-            `}
-        </style> */}
+  
             <style>
                 {`
 @media print {
