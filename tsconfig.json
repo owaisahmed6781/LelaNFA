@@ -3,6 +3,6 @@
     "compilerOptions": {
     "lib": ["ES2017", "DOM"],
     "target": "ES2017",
-     "ignoreDeprecations": "5.0"
+     "ignoreDeprecations": "6.0"
   },
 }
